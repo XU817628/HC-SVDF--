@@ -76,16 +76,16 @@ make -j
 - `bin/hcsvdf_server`：服务端
 - `bin/edge_sim`：边缘端模拟器（可通过 `-DBUILD_EDGE_SIM=OFF` 关闭编译）
 
-### 3) Qt 客户端
+### 3) Qt 客户端（qmake）
 
-Qt 客户端是独立工程：
+Qt 客户端已切换为 qmake 工程（推荐直接用 Qt Creator 打开 `client_qt/hcsvdf_client_qt.pro`）。
+
+命令行方式：
 
 ```bash
 cd client_qt
-mkdir -p build
-cd build
-cmake ..
-cmake --build .
+qmake hcsvdf_client_qt.pro
+make -j
 ```
 
 ---
