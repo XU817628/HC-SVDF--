@@ -1,0 +1,4 @@
+/mnt/hgfs/Work_C/AI_TraeProjects/EPlayer_rebuild/bulid-linux/CMakeFiles/hcsvdf_server.dir
+/mnt/hgfs/Work_C/AI_TraeProjects/EPlayer_rebuild/bulid-linux/CMakeFiles/edge_sim.dir
+/mnt/hgfs/Work_C/AI_TraeProjects/EPlayer_rebuild/bulid-linux/CMakeFiles/edit_cache.dir
+/mnt/hgfs/Work_C/AI_TraeProjects/EPlayer_rebuild/bulid-linux/CMakeFiles/rebuild_cache.dir

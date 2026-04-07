@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "hcsvdf_client_qt",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "hcsvdf_client_qt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hcsvdf_client_qt-Debug-1a9d5f06191bbc153a82.json",
+					"name" : "hcsvdf_client_qt",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/STUDY/Work_C/AI_TraeProjects/EPlayer_rebuild/client_qt/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Debug",
+		"source" : "E:/STUDY/Work_C/AI_TraeProjects/EPlayer_rebuild/client_qt"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

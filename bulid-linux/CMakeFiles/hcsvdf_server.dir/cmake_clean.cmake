@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "/mnt/hgfs/Work_C/AI_TraeProjects/EPlayer_rebuild/bin/hcsvdf_server"
+  "/mnt/hgfs/Work_C/AI_TraeProjects/EPlayer_rebuild/bin/hcsvdf_server.pdb"
+  "CMakeFiles/hcsvdf_server.dir/src/DB/DatabaseHelper.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/DB/DatabaseHelper.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/DB/MysqlClient.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/DB/MysqlClient.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/Server/CServer.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/Server/CServer.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/Server/HcSvdfBusiness.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/Server/HcSvdfBusiness.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/Socket/Epoll.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/Socket/Epoll.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/Socket/Socket.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/Socket/Socket.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/hcsvdf/AlarmStore.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/hcsvdf/AlarmStore.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/hcsvdf/DeviceRegistry.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/hcsvdf/DeviceRegistry.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/hcsvdf/DiagnosisEngine.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/hcsvdf/DiagnosisEngine.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/hcsvdf/SseHub.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/hcsvdf/SseHub.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/http/HttpParser.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/http/HttpParser.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/http/http_parser.c.o"
+  "CMakeFiles/hcsvdf_server.dir/src/http/http_parser.c.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/logger/Logger.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/logger/Logger.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/main.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/main.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/process/process.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/process/process.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/thread/Thread.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/thread/Thread.cpp.o.d"
+  "CMakeFiles/hcsvdf_server.dir/src/thread/threadpool.cpp.o"
+  "CMakeFiles/hcsvdf_server.dir/src/thread/threadpool.cpp.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C CXX)
+  include(CMakeFiles/hcsvdf_server.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

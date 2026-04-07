@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\process\process.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\DB\DatabaseHelper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\DB\MysqlClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\DB\Sqlite3Client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\DB\sqlite3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\http\HttpParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\http\http_parser.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\Socket\Epoll.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\Socket\Socket.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\encrypt\Crypto.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\thread\Thread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\thread\threadpool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\logger\Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\Server\CServer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\Server\EdoyunPlayerServer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{1A45F385-C7AE-3AE6-86AF-6E6B13DC67C1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

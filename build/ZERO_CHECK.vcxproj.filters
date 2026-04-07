@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\build\CMakeFiles\eaeaae3d93764bca3427b73e6802eb0c\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{175F40BC-D09A-3EEF-8402-42C7813021EE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+{
+  "db_host": "127.0.0.1",
+  "db_user": "root",
+  "db_password": "root",
+  "db_port": "3306",
+  "db_name": "hcsvdf_demo",
+
+  "rms_threshold": 1.2,
+  "device_timeout_ms": 3000,
+  "snapshot_root": "./data/alarm_snapshots"
+}
+

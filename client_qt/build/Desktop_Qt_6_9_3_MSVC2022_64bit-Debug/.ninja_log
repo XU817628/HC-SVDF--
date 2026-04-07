@@ -1,0 +1,5 @@
+# ninja log v5
+42	2497	7972558242720356	CMakeFiles/hcsvdf_client_qt.dir/WaveformWidget.cpp.obj	6b604e43c846aa2a
+2	2803	7972558245808278	CMakeFiles/hcsvdf_client_qt.dir/main.cpp.obj	c4a5511621ddb350
+23	3009	7972558247839048	CMakeFiles/hcsvdf_client_qt.dir/MainWindow.cpp.obj	83aec06e5b7a8374
+4	3414	7972570739835481	CMakeFiles/hcsvdf_client_qt.dir/MainWindow.cpp.obj	83aec06e5b7a8374

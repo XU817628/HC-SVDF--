@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\src\edge_sim\edge_sim.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\STUDY\Work_C\AI_TraeProjects\EPlayer_rebuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{1A45F385-C7AE-3AE6-86AF-6E6B13DC67C1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

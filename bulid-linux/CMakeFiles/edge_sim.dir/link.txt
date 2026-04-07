@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -rdynamic CMakeFiles/edge_sim.dir/src/edge_sim/edge_sim.cpp.o -o /mnt/hgfs/Work_C/AI_TraeProjects/EPlayer_rebuild/bin/edge_sim  -lpthread 
